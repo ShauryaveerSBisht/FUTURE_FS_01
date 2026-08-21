@@ -18,9 +18,6 @@ The website showcases my skills, projects, and contact details using basic web t
 - Project section with live demo & GitHub links
 - Contact section with email and social links
 
-## Live Demo
-https://future-fs-01-n2hm.onrender.com
-
 ## Author
 Prem  
 GitHub: https://github.com/ShauryaveerSBisht
